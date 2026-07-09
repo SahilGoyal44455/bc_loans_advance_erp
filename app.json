@@ -1,0 +1,13 @@
+{
+  "id": "c8b6f2e9-9d2a-4b1a-9f3c-1a2b3c4d5e6f",
+  "name": "SGLoan.Enterprise",
+  "publisher": "SGLoan",
+  "version": "0.1.0.0",
+  "brief": "Loan & Advance Management - scaffolding",
+  "description": "Finance-aligned loan management AL extension scaffolding for BC 27",
+  "platform": "27.0.0.0",
+  "application": "27.0.0.0",
+  "dependencies": [],
+  "screenshots": [],
+  "features": []
+}

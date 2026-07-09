@@ -1,0 +1,8 @@
+.alpackages/
+*.app
+.vscode/
+*.vsix
+.DS_Store
+node_modules/
+.env
+
